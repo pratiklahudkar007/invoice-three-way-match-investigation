@@ -1,0 +1,32 @@
+{
+  "orders": 450,
+  "invoices": 543,
+  "injected_positive": 100,
+  "flagged": 99,
+  "value_flagged_cents": 67024033,
+  "match": {
+    "tp": 99,
+    "fp": 0,
+    "tn": 443,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.99
+  },
+  "amount_only": {
+    "tp": 47,
+    "fp": 166,
+    "tn": 277,
+    "fn": 53,
+    "precision": 0.2207,
+    "recall": 0.47
+  },
+  "reason_counts": {
+    "DUPLICATE_REFERENCE": 10,
+    "ORDER_QUANTITY_EXCEEDED": 20,
+    "RECEIPT_QUANTITY_EXCEEDED": 46,
+    "SUPPLIER_MISMATCH": 16,
+    "UNIT_PRICE_VARIANCE": 18,
+    "UNKNOWN_PO": 19
+  },
+  "tolerance_bps": 100
+}
